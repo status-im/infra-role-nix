@@ -1,5 +1,4 @@
 ---
-nix_user: 'admin'
 nix_multi_install_user: admin
 nix_arch: 'x86_64'
 nix_platform: 'linux'

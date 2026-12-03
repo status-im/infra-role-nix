@@ -1,5 +1,5 @@
 ---
-nix_user: 'admin'
+nix_user: '{{ ansible_user_id }}'
 nix_version: '3.22.5'
 nix_installer_url: 'https://github.com/DeterminateSystems/nix-installer/releases/download/v{{ nix_version }}/nix-installer-{{ nix_arch }}-{{ nix_platform }}'
 nix_installer_path: '/tmp/nix-installer-{{ nix_version }}-{{ nix_arch }}-{{ nix_platform }}'
