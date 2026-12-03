@@ -53,5 +53,5 @@
   shell: |
     /nix/var/nix/profiles/default/bin/nix \
       --extra-experimental-features 'nix-command flakes' \
-      run nix-darwin/master#darwin-rebuild -- \
+      run github:LnL7/nix-darwin/{{ nix_darwin_flake_rev }}#darwin-rebuild -- \
       switch --flake /etc/nix-darwin
